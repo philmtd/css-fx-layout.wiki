@@ -47,6 +47,7 @@ This uses the following sizes:
 If you import the SCSS mixins (`@import "~css-fx-layout/src/lib/mixins";`) you have access to the following mixins: `phone`, `noPhone`, `tablet`, `desktop` and `noDesktop` which you can use like this:
 
 ```scss
+@import "~css-fx-layout/src/lib/mixins";
 // This will make the div blue on phones
 div {
     background-color: red;
