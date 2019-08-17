@@ -9,11 +9,18 @@
 | `data-layout-align` | `<main-axis>` `<cross-axis>` | main-axis: `start \| end \| center \| space-between \| space-around \| space-evenly`; cross-axis: `start \| end \| center \| baseline \| stretch` |
 
 ### Layout Gap
+**To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"` or include the separate minified CSS file, depending on how you use this library.**
+
+#### Attributes
 | Attribute | API | Values |
 | --- |---| --- |
 | `data-layout-gap` | `<gap in px, em, rem>` (customisable through SCSS mixin) | `1unit` - `24unit` (replace unit with `px`, `em` or `rem`) |
 
-To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"`!
+#### Mixins
+| Mixin | Description |
+|---|---|
+| `layoutGap($amount: 4, $unit: px)` | Equivalent to the `data-layout-gap` attribute. Instead of 4 and px you can use any unit and number you like. |
+| `fxLayoutGap($from: 1, $to: 24, $gapUnits: px em rem) | Generates customized layout-gap selectors in your project. See below. |
 
 Alternatively you can the mixins: `@import "~css-fx-layout/src/lib/mixins";` and then you can define your own layout-gap classes easily. This will reduce unnecessary CSS code in your project. To do this include the following mixin at the root of the SCSS:
 
@@ -24,6 +31,13 @@ Alternatively you can the mixins: `@import "~css-fx-layout/src/lib/mixins";` and
 // Customize:
 // This will create the classes/data-selectors from 1-12 and only for px and em values
 @include fxLayoutGap(1, 12, px em)
+```
+
+You can also set the gap between elements manually via SCSS using the `layoutGap` mixin:
+```scss
+div.my-flex-container {
+    @include layoutGap(4, px);
+}
 ```
 
 ### Show/Hide and media queries
@@ -47,7 +61,6 @@ This uses the following sizes:
 If you import the SCSS mixins (`@import "~css-fx-layout/src/lib/mixins";`) you have access to the following mixins: `phone`, `noPhone`, `tablet`, `desktop` and `noDesktop` which you can use like this:
 
 ```scss
-@import "~css-fx-layout/src/lib/mixins";
 // This will make the div blue on phones
 div {
     background-color: red;
