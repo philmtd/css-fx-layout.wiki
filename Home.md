@@ -18,7 +18,7 @@
 | `.fx-align--x-*` | replace `*` with a value | `start \| end \| center \| baseline \| stretch` | e.g. `fx-align--x-center` |
 
 ### Layout Gap
-**To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"` or include the separate minified CSS file, depending on how you use this library.**
+**Layout-gap is not imported by default because it adds a lot of unnecessary CSS if you don't use it. To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"`, use the mixin (recommended - see below) or include the separate minified CSS file, depending on how you use this library.**
 
 #### Attributes
 | Attribute | API | Values |
@@ -36,7 +36,7 @@
 | `layoutGap($amount: 4, $unit: px)` | Equivalent to the `data-layout-gap` attribute. Instead of 4 and px you can use any unit and number you like. |
 | `fxLayoutGap($from: 1, $to: 24, $gapUnits: px em rem) | Generates customized layout-gap selectors in your project. See below. |
 
-Alternatively you can the mixins: `@import "~css-fx-layout/src/lib/mixins";` and then you can define your own layout-gap classes easily. This will reduce unnecessary CSS code in your project. To do this include the following mixin at the root of the SCSS:
+You can import these mixins from here: `@import "~css-fx-layout/src/lib/mixins";` and then you can generate your own layout-gap classes easily. This will reduce unnecessary CSS code in your project. To do this include the following mixin at the root of the SCSS:
 
 ```scss
 // Default 1-24 and px, em and rem
