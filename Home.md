@@ -5,10 +5,10 @@
 ### Layout
 
 #### Attributes
-| Attribute | API | Values |
-| --- |---| --- |
-| `data-layout` | `<direction>` `[reverse]` `[wrap]` | `row \| column` |
-| `data-layout-align` | `<main-axis>` `<cross-axis>` | main-axis: `start \| end \| center \| space-between \| space-around \| space-evenly`; cross-axis: `start \| end \| center \| baseline \| stretch` |
+| Attribute | API | Values | Example |
+| --- |---| --- |---|
+| `data-layout` | `<direction>` `[reverse]` `[wrap]` | `row \| column` | `data-layout="row"` |
+| `data-layout-align` | `<main-axis>` `<cross-axis>` | main-axis: `start \| end \| center \| space-between \| space-around \| space-evenly`; cross-axis: `start \| end \| center \| baseline \| stretch` | `data-layout-align="start center"` |
 
 #### CSS classes
 | CSS Class | API | Values | Description |
