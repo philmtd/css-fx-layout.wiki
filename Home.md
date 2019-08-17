@@ -3,10 +3,19 @@
 ## API Overview
 
 ### Layout
+
+#### Attributes
 | Attribute | API | Values |
 | --- |---| --- |
 | `data-layout` | `<direction>` `[reverse]` `[wrap]` | `row \| column` |
 | `data-layout-align` | `<main-axis>` `<cross-axis>` | main-axis: `start \| end \| center \| space-between \| space-around \| space-evenly`; cross-axis: `start \| end \| center \| baseline \| stretch` |
+
+#### CSS classes
+| CSS Class | API | Values | Description |
+|---|---|---|---|
+| `.fx-layout-*` | replace `*` with a value | `row \| column \| reverse \| wrap` | e.g. `fx-layout-row`. If you want a reversed/wrapped row, you will also need `fx-layout-reverse` or `fx-layout-wrap`. |
+| `.fx-align--*-x | replace `*` with a value | `start \| end \| center \| space-between \| space-around \| space-evenly` | e.g. `fx-align--start-x` |
+| `.fx-align--x-* | replace `*` with a value | `start \| end \| center \| baseline \| stretch` | e.g. `fx-align--x-center` |
 
 ### Layout Gap
 **To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"` or include the separate minified CSS file, depending on how you use this library.**
