@@ -1,36 +1,34 @@
-# css-fx-layout
+# API Overview
 
-## API Overview
+## Layout
 
-### Layout
-
-#### Attributes
+### Attributes
 | Attribute | API | Values | Example |
 | --- |---| --- |---|
 | `data-layout` | `<direction>` `[reverse]` `[wrap]` | `row \| column` | `data-layout="row"` |
 | `data-layout-align` | `<main-axis>` `<cross-axis>` | main-axis: `start \| end \| center \| space-between \| space-around \| space-evenly`; cross-axis: `start \| end \| center \| baseline \| stretch` | `data-layout-align="start center"` |
 
-#### CSS classes
+### CSS classes
 | CSS Class | API | Values | Description |
 |---|---|---|---|
 | `.fx-layout-*` | replace `*` with a value | `row \| column \| reverse \| wrap` | e.g. `fx-layout-row`. If you want a reversed/wrapped row, you will also need `fx-layout-reverse` or `fx-layout-wrap`. |
 | `.fx-align--*-x` | replace `*` with a value | `start \| end \| center \| space-between \| space-around \| space-evenly` | e.g. `fx-align--start-x` |
 | `.fx-align--x-*` | replace `*` with a value | `start \| end \| center \| baseline \| stretch` | e.g. `fx-align--x-center` |
 
-### Layout Gap
+## Layout Gap
 **Layout-gap is not imported by default because it adds a lot of unnecessary CSS if you don't use it. To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"`, use the mixin (recommended - see below) or include the separate minified CSS file, depending on how you use this library.**
 
-#### Attributes
+### Attributes
 | Attribute | API | Values |
 | --- |---| --- |
 | `data-layout-gap` | `<gap in px, em, rem>` (customisable through SCSS mixin) | `1unit` - `24unit` (replace unit with `px`, `em` or `rem`) |
 
-#### CSS classes
+### CSS classes
 | CSS Class | API | Values | Description |
 |---|---|---|---|
 | `.fx-gap--XY` | Replace X with a number and Y with a unit | X: 1-24, Y: `px \| em \| rem` | e.g. `fx-gap-4px`. If you choose to customize the selectors (see below) you may have different units and number ranges. |
 
-#### Mixins
+### Mixins
 | Mixin | Description |
 |---|---|
 | `layoutGap($amount: 4, $unit: px)` | Equivalent to the `data-layout-gap` attribute. Instead of 4 and px you can use any unit and number you like. |
@@ -54,7 +52,7 @@ div.my-flex-container {
 }
 ```
 
-### Show/Hide and media queries
+## Show/Hide and media queries
 No value required.
 
 | Attribute | Description |
