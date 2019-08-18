@@ -56,6 +56,7 @@ div.my-flex-container {
 
 ### Show/Hide and media queries
 No value required.
+
 | Attribute | Description |
 |---|---|
 | `data-hide-phone` | Hides the element on phones |
@@ -66,6 +67,7 @@ No value required.
 | `data-show-tablet` | Shows the element only on tablets |
 
 This uses the following sizes:
+
 | Name | Screen Size |
 |---|---|
 | Phone | max-width: 479px |
