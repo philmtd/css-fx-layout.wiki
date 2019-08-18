@@ -15,6 +15,27 @@
 | `.fx-align--*-x` | replace `*` with a value | `start \| end \| center \| space-between \| space-around \| space-evenly` | e.g. `fx-align--start-x` |
 | `.fx-align--x-*` | replace `*` with a value | `start \| end \| center \| baseline \| stretch` | e.g. `fx-align--x-center` |
 
+### Responsive API
+You can append `--desktop`, `--tablet` or `--phone` either to the data-attribute or the CSS class to get a separate layout on one of those screen sizes (see below for a list of the screen sizes). For example you could do this:
+
+```html
+<div data-layout="row" data-layout-gap="24px" data-layout--phone="column reverse">
+  <div>First</div>
+  <div>Second</div>
+</div>
+```
+
+It will show the divs next to each other with a gap of 24 pixels in a row by default. On phones the divs will be aligned in a column and reversed, so the second div will be shown above the first. Here's the same example using classes:
+
+```html
+<div class="fx-layout-row fx-gap--24px fx-layout-column--phone fx-layout-reverse--phone">
+  <div>First</div>
+  <div>Second</div>
+</div>
+```
+
+**The responsive API is currently only implemented for `layout` and *not* for `layout-align`.**
+
 ## Layout Gap
 **Layout-gap is not imported by default because it adds a lot of unnecessary CSS if you don't use it. To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"`, use the mixin (recommended - see below) or include the separate minified CSS file, depending on how you use this library.**
 
