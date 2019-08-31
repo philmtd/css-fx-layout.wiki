@@ -37,7 +37,7 @@ It will show the divs next to each other with a gap of 24 pixels in a row by def
 **The responsive API is currently only implemented for `layout` and *not* for `layout-align`.**
 
 ## Layout Gap
-**Layout-gap is not imported by default because it adds a lot of unnecessary CSS if you don't use it. To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap;"`, use the mixin (recommended - see below) or include the separate minified CSS file, depending on how you use this library.**
+**Layout-gap is not imported by default because it adds a lot of unnecessary CSS if you don't use it. To use layout-gap you need to `@import "~css-fx-layout/src/layout-gap";`, use the mixin (recommended - see below) or include the separate minified CSS file, depending on how you use this library.**
 
 ### Attributes
 | Attribute | API | Values |
