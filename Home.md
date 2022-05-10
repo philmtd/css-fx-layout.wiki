@@ -53,7 +53,7 @@ It will show the divs next to each other with a gap of 24 pixels in a row by def
 | Mixin | Description |
 |---|---|
 | `layoutGap($amount: 4, $unit: px)` | Equivalent to the `data-layout-gap` attribute. Instead of 4 and px you can use any unit and number you like. |
-| `fxLayoutGap($from: 1, $to: 24, $gapUnits: px em rem) | Generates customized layout-gap selectors in your project. See below. |
+| `fxLayoutGap($from: 1, $to: 24, $gapUnits: px em rem)` | Generates customized layout-gap selectors in your project. See below. |
 
 You can import these mixins from here: `@import "~css-fx-layout/src/lib/mixins";` and then you can generate your own layout-gap classes easily. This will reduce unnecessary CSS code in your project. To do this include the following mixin at the root of the SCSS:
 
