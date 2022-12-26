@@ -1,3 +1,19 @@
+# Getting started
+
+How to quickly set this library up in your project:
+
+```
+npm i -s css-fx-layout
+```
+
+Then add the following to your main stylesheet according to your needs:
+```scss
+@use "css-fx-layout/src/lib/mixins" as fx;
+@import "css-fx-layout";
+
+@include fx.fxLayoutGap(1, 8, px em); // customise according to your needs
+```
+
 # API Overview
 
 ## Layout
