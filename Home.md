@@ -63,7 +63,7 @@ It will show the divs next to each other with a gap of 24 pixels in a row by def
 ### CSS classes
 | CSS Class | API | Values | Description |
 |---|---|---|---|
-| `.fx-gap--XY` | Replace X with a number and Y with a unit | X: 1-24, Y: `px \| em \| rem` | e.g. `fx-gap-4px`. If you choose to customize the selectors (see below) you may have different units and number ranges. |
+| `.fx-gap--XY` | Replace X with a number and Y with a unit | X: 1-24, Y: `px \| em \| rem` | e.g. `fx-gap--4px`. If you choose to customize the selectors (see below) you may have different units and number ranges. |
 
 ### Mixins
 | Mixin | Description |
