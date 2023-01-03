@@ -190,10 +190,12 @@ You also get access to mixins named like the media break points, e.g. `xs` or `p
 apply your own styles based on the respective screen size:
 
 ```scss
+@use "css-fx-layout" as fx;
+
 // This will make the div blue on xs sized screens
 div {
 	background-color: red;
-	@include xs {
+	@include fx.xs {
 		background-color: blue;
 	}
 }
